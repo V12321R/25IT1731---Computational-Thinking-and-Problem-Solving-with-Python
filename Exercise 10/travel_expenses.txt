@@ -1,0 +1,18 @@
+TRAVEL EXPENSE RECORDS:
+Food : Rs. 450
+Transport : Rs. 300
+Accommodation : Rs. 1500
+Shopping : Rs. 800
+Food : Rs. 250
+Transport : Rs. 200
+Food : Rs. 350
+
+Total Expenditure:Rs. 3850
+
+CATEGORY-WISE SUMMARY 
+Food : Rs. 1050
+Transport : Rs. 500
+Accommodation : Rs. 1500
+Shopping : Rs. 800
+
+Highest Expenditure:Accommodation : Rs. 1500

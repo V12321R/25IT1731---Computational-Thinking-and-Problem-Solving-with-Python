@@ -1,0 +1,9 @@
+The product is excellent and easy to use. - Positive
+The quality is poor and disappointing. - Negative
+The delivery was fast and the service was good. - Positive
+The product is bad and expensive. - Negative
+The product is average. - Neutral
+
+Positive Reviews: 2
+Negative Reviews: 2
+Neutral Reviews: 1
