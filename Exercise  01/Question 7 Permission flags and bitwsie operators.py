@@ -10,3 +10,10 @@ print("a AND b:", a and b)
 #OR:
 print("a OR b:", a or b)
 
+#XOR
+print("a XOR b:", a ^ b)
+
+#NOT
+print("not a, not b:", ~a, "and", ~b)
+
+
